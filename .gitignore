@@ -1,0 +1,31 @@
+# секреты
+.env
+.env.*
+!.env.example
+
+# виртуальное окружение
+venv/
+.venv/
+env/
+
+# кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# локальные данные и артефакты парсера
+data/
+out/
+logs/
+
+# системное
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
